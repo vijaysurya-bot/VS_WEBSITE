@@ -1,0 +1,419 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>VS_TRIALS! - Personal Portfolio</title>
+    <style>
+        /* CSS SECTION - All styles are here for easy editing */
+        
+        /* === CUSTOMIZATION VARIABLES - Change these first === */
+        :root {
+            /* Color Scheme - Easy to customize */
+            --primary-gradient: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            --secondary-gradient: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);
+            --accent-color: #4facfe;
+            --text-dark: #2c3e50;
+            --text-light: #ecf0f1;
+            --bg-color: #f8fafc;
+            --card-bg: rgba(255, 255, 255, 0.95);
+            --shadow: 0 20px 40px rgba(0,0,0,0.1);}<img 
+  src="https://i.ibb.co/0ybqmjV1/vs-png.jpg" 
+   
+  class="profile-image">
+
+<h1 id="your-name">PERSONAL WEBSITE-VIJAY SURYA V.S</h1>
+<div class="email" id="vijaysuryasigil10@gmail.com">
+  Student • Creator • Future Entrepreneur
+</div>
+
+        
+        /* === RESET & BASE STYLES === */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            color: var(--text-dark);
+            background: var(--bg-color);
+            overflow-x: hidden;
+        }
+        
+        /* === HERO SECTION - Main Header === */
+        .hero {
+            min-height: 100vh;
+            background: var(--primary-gradient);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .hero::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1000"><defs><radialGradient id="a" cx="50%" cy="50%"><stop offset="0%" stop-color="rgba(255,255,255,0.1)"/><stop offset="100%" stop-color="rgba(255,255,255,0)"/></radialGradient></defs><circle cx="3000" cy="3000" r="200" fill="url(%23a)"><animate attributeName="r" values="200;250;200" dur="30s" repeatCount="indefinite"/></circle><circle cx="700" cy="700" r="150" fill="url(%23a)"><animate attributeName="r" values="150;200;150" dur="30s" repeatCount="indefinite"/></circle></svg>');
+            animation: float 8s ease-in-out infinite;
+        }
+        
+        @keyframes float {
+            0%, 100% { transform: translateY(0px) rotate(0deg); }
+            50% { transform: translateY(-20px) rotate(180deg); }
+        }
+        
+        .hero-content {
+            max-width: 800px;
+            padding: 2rem;
+            position: relative;
+            z-index: 2;
+        }
+        
+        .hero h1 {
+            font-size: clamp(2.5rem, 5vw, 4rem);
+            background: linear-gradient(45deg, var(--text-light), #fff);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+            margin-bottom: 1rem;
+            font-weight: 700;
+        }
+        
+        .hero .email {
+            font-size: 1.5rem;
+            color: var(--text-light);
+            margin-bottom: 2rem;
+            opacity: 0.9;
+        }
+        
+        /* === CONTAINER FOR SECTIONS === */
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 2rem;
+        }
+        
+        /* === LOGOS SECTION === */
+        .logos-section {
+            padding: 5rem 0;
+            background: var(--card-bg);
+        }
+        
+        .section-title {
+            text-align: center;
+            font-size: 2.5rem;
+            margin-bottom: 3rem;
+            background: var(--secondary-gradient);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+        
+        .logos-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 2rem;
+            margin-bottom: 2rem;
+        }
+        
+        .logo-card {
+            background: white;
+            border-radius: 20px;
+            padding: 2rem;
+            text-align: center;
+            box-shadow: var(--shadow);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            border: 1px solid rgba(255,255,255,0.2);
+        }
+        
+        .logo-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 30px 60px rgba(0,0,0,0.15);
+        }
+        
+        .logo-placeholder {
+            width: 120px;
+            height: 120px;
+            border: 3px dashed var(--accent-color);
+            border-radius: 16px;
+            margin: 0 auto 1rem;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            background: linear-gradient(45deg, var(--accent-color), var(--primary-gradient));
+            color: white;
+            font-weight: bold;
+            transition: all 0.3s ease;
+        }
+        
+        .logo-placeholder:hover {
+            background: var(--secondary-gradient);
+        }
+        
+        /* === AD SPACE SECTION === */
+        .ad-section {
+            padding: 5rem 0;
+            background: var(--primary-gradient);
+            text-align: center;
+        }
+        
+        .ad-space {
+            max-width: 728px;
+            height: 90px;
+            margin: 0 auto;
+            background: linear-gradient(45deg, #ff6b6b, #ffd93d);
+            border-radius: 16px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            font-size: 1.2rem;
+            font-weight: bold;
+            box-shadow: var(--shadow);
+            transition: transform 0.3s ease;
+        }
+        
+        .ad-space:hover {
+            transform: scale(1.05);
+        }
+        
+        /* === CONTACT SECTION === */
+        .contact-section {
+            padding: 5rem 0;
+            background: var(--card-bg);
+        }
+        
+        .contact-form {
+            max-width: 600px;
+            margin: 0 auto;
+            background: white;
+            padding: 3rem;
+            border-radius: 24px;
+            box-shadow: var(--shadow);
+        }
+        
+        .form-group {
+            margin-bottom: 1.5rem;
+        }
+        
+        .form-group label {
+            display: block;
+            margin-bottom: 0.5rem;
+            font-weight: 600;
+            color: var(--text-dark);
+        }
+        
+        .form-group input,
+        .form-group textarea {
+            width: 100%;
+            padding: 1rem;
+            border: 2px solid #e1e8ed;
+            border-radius: 12px;
+            font-size: 1rem;
+            transition: border-color 0.3s ease;
+            background: #fafbfc;
+        }
+        
+        .form-group input:focus,
+        .form-group textarea:focus {
+            outline: none;
+            border-color: var(--accent-color);
+            background: white;
+        }
+        
+        .submit-btn {
+            width: 100%;
+            padding: 1.2rem;
+            background: var(--secondary-gradient);
+            color: white;
+            border: none;
+            border-radius: 12px;
+            font-size: 1.1rem;
+            font-weight: 600;
+            cursor: pointer;
+            transition: transform 0.3s ease;
+        }
+        
+        .submit-btn:hover {
+            transform: translateY(-2px);
+        }
+        
+        /* === FOOTER === */
+        .footer {
+            background: var(--text-dark);
+            color: var(--text-light);
+            text-align: center;
+            padding: 2rem 0;
+        }
+        
+        /* === RESPONSIVE DESIGN === */
+        @media (max-width: 768px) {
+            .container {
+                padding: 0 1rem;
+            }
+            
+            .hero-content {
+                padding: 1rem;
+            }
+            
+            .logos-grid {
+                grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+                gap: 1.5rem;
+            }
+            
+            .contact-form {
+                padding: 2rem 1.5rem;
+            }
+            
+            .section-title {
+                font-size: 2rem;
+            }
+        }
+        
+        @media (max-width: 480px) {
+            .hero h1 {
+                font-size: 2rem;
+            }
+            
+            .logo-placeholder {
+                width: 100px;
+                height: 100px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- HTML STRUCTURE - Easy to customize content -->
+    
+    <!-- === HERO SECTION === -->
+    <!-- Edit your name and email in CSS :root variables above -->
+    <section class="hero">
+        <div class="hero-content">
+            <h1 id="your-name">VIJAY SURYA V.S</h1>
+            <div class="email" id="your-email">vijaysuryasigil10@gmail.com</div>
+        </div>
+    </section>
+    
+    <!-- === LOGOS SECTION === -->
+    <!-- HOW TO ADD LOGOS: Replace src="logo1.png" with your image path -->
+    <!-- Upload images to same folder as this HTML file -->
+    <section class="logos-section">
+        <div class="container">
+            <h2 class="section-title">My Logos & Brands</h2>
+    <div class="logos-grid">
+<div class="logos-grid">
+
+    <div class="logo-card">
+        <div class="logo-placeholder">
+            <img src="https://i.ibb.co/Z6C3hQDf/mylogo.png" alt="AlphaWolf VS">
+        </div>
+        <h3>LION</h3>
+        <p>Symbol</p>
+    </div>
+
+    <div class="logo-card">
+        <div class="logo-placeholder">
+            <img src="https://i.ibb.co/0ybqmjV1/vs-png.jpg" alt="VS Logo">
+        </div>
+        <h3>🆚</h3>
+        <p>Personal brand</p>
+    </div>
+
+    <div class="logo-card">
+        <div class="logo-placeholder">
+            <img src="https://i.ibb.co/dsHDmNbn/ALPHA-png.jpg" alt="Lion Symbol">
+        </div>
+        <h3>ALPHAWOLF_VS</h3>
+        <p>Main Brand & Identity</p>
+    </div>
+
+</div>
+    </div>
+    </section>
+    
+    <!-- === ADVERTISING SPACE === -->
+    <!-- Perfect for Google Adsense or your affiliate banners -->
+    <section class="ad-section">
+        <div class="container">
+            <h2 class="section-title" style="color: white; -webkit-text-fill-color: white;">Advertisement!!!</h2>
+            <div class="ad-space">
+                <!-- PASTE YOUR AD CODE HERE -->
+                <!-- Example for Google Adsense 728x90 banner: -->
+                <!-- <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js"></script> -->
+                <!-- <ins class="adsbygoogle" style="display:inline-block;width:728px;height:90px" data-ad-client="YOUR-ID" data-ad-slot="YOUR-SLOT"></ins> -->
+                <!-- <script>(adsbygoogle = window.adsbygoogle || []).push({});</script> -->
+                 (DO FOLLOW on instagram!!)
+                  @vijay_surya_vs[official -logo]
+            </div>
+        </div>
+    </section>
+    
+    <!-- === CONTACT FORM === -->
+    <!-- Form sends to your email via Formspree or similar service -->
+    <section class="contact-section">
+        <div class="container">
+            <h2 class="section-title">SAY HI TO ME 👋</h2>
+            <form class="contact-form" action="https://formspree.io/f/YOUR_FORM_ID" method="POST">
+                <!-- CHANGE ACTION URL: Sign up at formspree.io, replace YOUR_FORM_ID -->
+                
+                <div class="form-group">
+                    <label for="name">Your Name</label>
+                    <input type="text" id="name" name="name" required>
+                </div>
+                
+                <div class="form-group">
+                    <label for="email">Your Email</label>
+                    <input type="email" id="email" name="email" required>
+                </div>
+                
+                <div class="form-group">
+                    <label for="subject">Subject</label>
+                    <input type="text" id="subject" name="subject" required>
+                </div>
+                
+                <div class="form-group">
+                    <label for="message">Message</label>
+                    <textarea id="message" name="message" rows="6" required></textarea>
+                </div>
+                
+                <button type="submit" class="submit-btn">Send Message</button>
+            </form>
+        </div>
+    </section>
+    
+    <!-- === FOOTER === -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2026 <span id="your-name-footer">Vijay Surya V.S</span>. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script>
+        // === EASY CUSTOMIZATION SCRIPT ===
+        // Update all name instances automatically
+        document.addEventListener('DOMContentLoaded', function() {
+            const yourName = document.getElementById('your-name').textContent;
+            document.getElementById('your-name-footer').textContent = yourName;
+        });
+        
+        // Smooth scrolling for anchor links (if you add any)
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                document.querySelector(this.getAttribute('href')).scrollIntoView({
+                    behavior: 'smooth'
+                });
+            });
+        });
+    </script>
+</body>
+</html>
